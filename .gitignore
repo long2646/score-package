@@ -1,0 +1,58 @@
+
+# ==============================
+# Output files
+# ==============================
+output/
+**/output/
+
+# ==============================
+# Docker related files
+# ==============================
+Dockerfile
+Dockerfile.*
+docker-compose*.yml
+docker-compose*.yaml
+.dockerignore
+
+
+test.py
+# Ignore all raw data
+input/raw_data/*
+
+# Keep only this TSX folder
+!input/raw_data/TSX.202407/
+!input/raw_data/TSX.202407/**
+
+
+# ==============================
+# Python cache
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual environments
+# ==============================
+venv/
+.venv/
+env/
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+*.bak
+
+# ==============================
+# Excel temporary files
+# ==============================
+~$*.xlsx
+~$*.xls
